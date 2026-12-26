@@ -202,7 +202,7 @@ footer p{max-width:72ch}
     <p>If you downloaded PalPlay from this page and want to run it, click <b>More info</b>, then <b>Run anyway</b>. If your copy came from anywhere else, delete it and download it here. Don't click past this warning for apps you don't trust.</p>
    </div>
    <div class="qs">
-    <details><summary>Which download should I get?</summary><p>The main one has everything it needs. The smaller one only works if you already have the .NET 10 Desktop Runtime from Microsoft.</p></details>
+    <details id="which" hidden><summary>Which download should I get?</summary><p>The main one has everything it needs. The smaller one only works if you already have the .NET 10 Desktop Runtime from Microsoft.</p></details>
     <details><summary>Do I need my own accounts?</summary><p>Yes, for Netflix, Hulu, Disney+ and Crunchyroll. You sign in on their own sites inside the window. Some copy protected videos may not play. Google blocks signing in to Google accounts inside apps like this one.</p></details>
     <details><summary>How do I check my download is the real one?</summary><p>In PowerShell, run <code>Get-FileHash PalPlay-app.zip</code> and compare the result with this:<br><code id="hash">Shown when a download is available.</code></p></details>
    </div>
@@ -247,6 +247,7 @@ const draw=data=>{
   aim($('main-dl'),full);
   $('main-info').textContent=`Version ${now.version}, ${mb(full.size)}. Windows 10 and 11, 64 bit.`;
   if(small)$('main-info').append(el('br'),aim(el('a','',`Smaller download, ${mb(small.size)}, needs .NET 10`),small));
+  $('which').hidden=!small;
   $('hash').textContent=full.sha256.toUpperCase();
  }else{
   // Nothing released yet.
