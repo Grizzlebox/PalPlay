@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 517331,
+  "sequence": 517976,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,32 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-26",
+          "title": "My Music, My Videos, live alerts and favorites",
+          "notes": [
+            "My Music: pick a folder in Listen and play your own songs",
+            "My Videos: pick a folder in Watch and play your own movies and clips",
+            "Twitch live alerts: the bell lights up when someone you follow goes live",
+            "Small live pop ups that you can turn on or off in settings",
+            "Favorites: star the buttons you use most and they show up on Home",
+            "Seven new services: Plex, Viki, HBO Max, Prime Video, Paramount\u002B, Tubi and Pluto TV",
+            "Stream pictures for live Twitch channels",
+            "Type a service\u0027s name in the search bar to open it",
+            "Choose YouTube or Google as your default search",
+            "Slimmer side bar"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.7.0/PalPlay-app.zip",
+              "size": 63032404,
+              "sha256": "ffa8ac9628b5d4c1e7e18984ba4d7144e2cb1881670c14898a967e4f7c3814b5"
+            }
+          ]
+        },
         {
           "version": "2.4.1",
           "date": "2026-12-26",
