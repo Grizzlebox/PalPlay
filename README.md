@@ -39,6 +39,6 @@ If the two codes don't match, don't open the file.
 
 ## Something not working?
 
-[Open an issue](https://github.com/Grizzlebox/PalPlay/issues) and say what you did, what happened and which version you have. The gear menu shows the version. Issues are public, so leave out passwords and account details.
+Ask on [Discord](https://discord.gg/H53y3tXms6), or [open an issue](https://github.com/Grizzlebox/PalPlay/issues) and say what you did, what happened and which version you have. The gear menu shows the version. Issues are public, so leave out passwords and account details.
 
-PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google or Spotify. Their names belong to them.
+PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google, Twitch, Kick, Discord or Spotify. Their names belong to them.

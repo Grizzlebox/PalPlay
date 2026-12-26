@@ -68,9 +68,19 @@ nav a:hover{color:var(--lime)}
 .win{border-radius:12px;overflow:hidden;background:#0b0b12;box-shadow:0 22px 50px #0009;font-size:14px}
 .bar{display:flex;align-items:center;gap:10px;padding:8px 12px;color:#b9b9c6}
 .bar i{flex:1;font-style:normal;background:#1c1c28;border-radius:7px;padding:5px 11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pick{position:relative}
-.pick div{background:#0b0714;border-radius:9px;position:absolute;inset:auto 3% 7.6%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
-.pick b{background:#10101a;border:2px solid var(--c);border-radius:8px;text-align:center;font-size:clamp(11px,1.15vw,14px);padding:clamp(2px,.45vw,6px) 2px;font-weight:700}
+.home{display:grid;grid-template-columns:92px minmax(0,1fr);background:#14141d}
+.home ul{list-style:none;margin:0;padding:10px 6px;display:grid;gap:4px;align-content:start;background:#0d0d14;color:#c9c9d6;font-weight:600;font-size:13px}
+.home li{padding:7px 10px;border-radius:7px}
+.home .on{background:#a6ea1c2b;color:var(--lime)}
+.main{padding:12px}
+.main img{width:100%;aspect-ratio:2.5;object-fit:cover;object-position:50% 12%;border-radius:9px}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;margin-top:12px;font-size:13px}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:7px}
+.vids span{position:relative;aspect-ratio:16/10;border-radius:7px;overflow:hidden;background:linear-gradient(150deg,hsl(var(--h) 55% 42%),hsl(var(--h) 60% 18%));display:grid;place-items:center}
+.vids span::before{content:"";border:solid transparent;border-width:8px 0 8px 13px;border-left-color:#fff}
+.vids span::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:var(--p);background:var(--lime)}
+.live{margin-top:7px;background:#20202c;border-radius:7px;padding:7px 9px;line-height:1.3;font-size:13px}
+.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#2fd566;margin-right:7px}
 .song{display:flex;align-items:center;gap:12px;padding:11px 14px;border-top:3px solid var(--lime)}
 .song img{width:40px;height:40px;border-radius:7px}
 .song span{flex:1;line-height:1.3}
@@ -106,7 +116,8 @@ details p{margin:0 0 14px;max-width:70ch}
 code{overflow-wrap:anywhere;font-size:14px;color:var(--ink)}
 footer{padding-block:36px 48px;color:var(--soft);font-size:15px}
 footer .wrap{display:flex;gap:14px 40px;justify-content:space-between}
-footer p{max-width:72ch}
+footer p{max-width:72ch;flex:1}
+footer a{flex:none}
 #toast{position:fixed;z-index:9;right:max(5vw,16px);top:76px;width:min(380px,100% - 32px);background:var(--ink);color:#1a0d2e;border-radius:16px;padding:16px 18px;box-shadow:0 18px 50px #000a;display:flex;gap:14px;align-items:center}
 #toast p{flex:1;line-height:1.4}
 #toast button{border:0;background:#e0d3f5;color:#1a0d2e;min-height:44px;padding:0 14px;border-radius:10px;font:700 15px Figtree,sans-serif;cursor:pointer}
@@ -119,7 +130,8 @@ footer p{max-width:72ch}
  .rel{grid-template-columns:minmax(0,1fr)}
  .rel .btn{justify-self:start;margin-top:8px}
  .none,footer .wrap{flex-direction:column;align-items:flex-start}
- .pick b{font-size:clamp(11px,2.6vw,15px)}
+ .home{grid-template-columns:70px minmax(0,1fr)}
+ .cols{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -128,7 +140,7 @@ footer p{max-width:72ch}
 <header>
  <div class="wrap">
   <a class="brand" href="#top"><img src="img/icon.png" alt="">PalPlay</a>
-  <nav aria-label="Main"><a href="#about">What it does</a><a href="#new">What's new</a><a href="#addons">Add-ons</a><a href="#install">Install</a></nav>
+  <nav aria-label="Main"><a href="#about">What it does</a><a href="#new">What's new</a><a href="#addons">Add-ons</a><a href="#install">Install</a><a href="https://discord.gg/H53y3tXms6">Discord</a></nav>
   <button id="bell" aria-label="Updates" aria-expanded="false" aria-controls="panel">
    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 8h-17C3.5 16 6 15 6 9Z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg>
    <span id="count" hidden></span>
@@ -159,10 +171,18 @@ footer p{max-width:72ch}
  <section class="band" id="about">
   <div class="wrap split">
    <div class="desk">
-    <div class="win" role="img" aria-label="Drawing of the PalPlay window with the service picker on top and music controls below">
+    <div class="win" role="img" aria-label="Drawing of the PalPlay window: the Home page with a side bar, videos to continue, live streamers, and music controls below">
      <div class="bar"><i>Paste a link or type to search</i></div>
-     <div class="pick"><img src="img/palplay-art.jpg" width="1168" height="784" alt="" loading="lazy">
-      <div><b style="--c:#e50914">Netflix</b><b style="--c:#1ce783">Hulu</b><b style="--c:#3f7cff">Disney+</b><b style="--c:#f47521">Crunchyroll</b><b style="--c:#ff4040">YouTube</b><b style="--c:#fbbc05">Google</b></div></div>
+     <div class="home">
+      <ul><li class="on">Home</li><li>Watch</li><li>Listen</li><li>Read</li><li>Vault</li><li>Loot</li></ul>
+      <div class="main">
+       <img src="img/palplay-art.jpg" width="1168" height="784" alt="" loading="lazy">
+       <div class="cols">
+        <div><b>Continue watching</b><div class="vids"><span style="--p:62%;--h:285"></span><span style="--p:28%;--h:85"></span></div></div>
+        <div><b>Live now</b><p class="live">Your favorite streamer</p><p class="live">Another one</p></div>
+       </div>
+      </div>
+     </div>
      <div class="song"><img src="img/icon.png" alt=""><span>Your music<small>Spotify</small></span>
       <svg viewBox="0 0 84 24" fill="currentColor"><path d="M4 5h3v14H4zM20 5v14L8 12zM36 4l14 8-14 8zM64 5v14l12-7zM77 5h3v14h-3z"/></svg></div>
     </div>
@@ -173,8 +193,9 @@ footer p{max-width:72ch}
     <dl>
      <div><dt>Stays in front</dt><dd>PalPlay floats above your other windows. Drag any edge to make it as big or small as you like.</dd></div>
      <div><dt>Video and music together</dt><dd>Show both in one window, or switch either one off. Spotify controls and volume stay in reach.</dd></div>
-     <div><dt>Pick a service or paste a link</dt><dd>Open Netflix, Hulu, Disney+, Crunchyroll or YouTube with your own account, or type to search YouTube.</dd></div>
-     <div><dt>Remembers what you played</dt><dd>Your history stays on your PC, and you can wipe everything from the gear menu.</dd></div>
+     <div><dt>Pick a service or paste a link</dt><dd>Open Netflix, Hulu, Disney+, Crunchyroll, YouTube, Twitch or Kick, or type to search YouTube. You can add your own links too.</dd></div>
+     <div><dt>Picks up where you left off</dt><dd>Continue watching brings back your YouTube videos. Your history stays on your PC, and you can wipe it from the gear menu.</dd></div>
+     <div><dt>Shows who's live</dt><dd>Connect Twitch and a green dot shows when someone you follow is streaming.</dd></div>
     </dl>
    </div>
   </div>
@@ -209,7 +230,7 @@ footer p{max-width:72ch}
   </div>
  </section>
 </main>
-<footer><div class="wrap"><p>PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google or Spotify. Their names belong to them.</p><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><p>PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google, Twitch, Kick, Discord or Spotify. Their names belong to them.</p><a href="https://discord.gg/H53y3tXms6">Join the Discord</a><a href="#top">Back to top</a></div></footer>
 <div id="toast" role="status" hidden><p></p><button>Close</button></div>
 
 <script>
