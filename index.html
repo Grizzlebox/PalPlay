@@ -238,6 +238,9 @@ document.addEventListener('click',e=>{if(!panel.contains(e.target)&&!bell.contai
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){show(false);bell.focus()}});
 bell.onclick=()=>{$('toast').hidden=true;show(panel.hidden)};
 
+// Older PalPlay versions that stay in What's new but can't be downloaded here anymore.
+const retired=['2.1.0'];
+
 const draw=data=>{
  const items=data.items||[],apps=items.filter(i=>i.type==='app'),adds=items.filter(i=>i.type==='addon');
  const all=items.flatMap(i=>(i.releases||[]).map(r=>({...r,item:i,key:i.id+'@'+r.version}))).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
@@ -260,7 +263,7 @@ const draw=data=>{
   left.append(el('div','ver',r.version),el('time','',day(r.date)));
   ul.append(...(r.notes||[]).map(n=>el('li','',n)));mid.append(el('h3','',r.title),ul);row.append(left,mid);
   const f=r.files.find(f=>f.kind==='full')||r.files[0];
-  if(f)row.append(button(f,i?'Get this version':'Download'));
+  if(f&&!(i&&retired.includes(r.version)))row.append(button(f,i?'Get this version':'Download'));
   return row})));
  else $('releases').replaceChildren(el('p','lead','The first version is on its way. It will show up here as soon as it is ready to download.'));
 
