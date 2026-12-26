@@ -1,5 +1,33 @@
 {
   "schema": 1,
-  "sequence": 0,
-  "items": []
+  "sequence": 1,
+  "items": [
+    {
+      "id": "palplay",
+      "type": "app",
+      "name": "PalPlay",
+      "summary": "Video and music in one small window that stays on top.",
+      "releases": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-25",
+          "title": "PalPlay is here",
+          "notes": [
+            "Watch YouTube and other videos in a window that stays on top",
+            "Control Spotify without leaving what you\u0027re doing",
+            "Get a bell and a pop up when there\u0027s something new"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.1.0/PalPlay-app.zip",
+              "size": 62816036,
+              "sha256": "4496af4f110dfaaecdcec7590a8460568b4fce9a685f088b25dc31f6fa2c4c7a"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
