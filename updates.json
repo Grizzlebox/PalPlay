@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 2,
+  "sequence": 517331,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,29 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-26",
+          "title": "New home page and Twitch live dots",
+          "notes": [
+            "New Home page and side bar with Watch, Listen, Read, Vault and Loot. More is coming to these pages.",
+            "Connect Twitch to see who you follow is live, with a green dot.",
+            "Continue watching picks up YouTube videos where you left off.",
+            "Add your own links, and move or hide buttons to suit you.",
+            "Twitch and Kick added to the players.",
+            "Join our Discord button.",
+            "Spotify now closes with PalPlay if you opened it after PalPlay. You can turn this off in settings."
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.4.1/PalPlay-app.zip",
+              "size": 63006431,
+              "sha256": "33c3c13b60c99d52dd54014b000ecadc720a71eea526265a9e120d4acd122889"
+            }
+          ]
+        },
         {
           "version": "2.1.2",
           "date": "2026-12-25",
