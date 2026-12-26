@@ -260,7 +260,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){show
 bell.onclick=()=>{$('toast').hidden=true;show(panel.hidden)};
 
 // Older PalPlay versions that stay in What's new but can't be downloaded here anymore.
-const retired=['2.1.0'];
+const retired=['2.1.0','2.1.2'];
 
 const draw=data=>{
  const items=data.items||[],apps=items.filter(i=>i.type==='app'),adds=items.filter(i=>i.type==='addon');
