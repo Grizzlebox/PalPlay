@@ -2,7 +2,7 @@
 
 **Your shows and music, always on top.** PalPlay is one small window for video and Spotify that stays in front while you game, work or chill. It runs on Windows 10 (version 2004 or later) and Windows 11, 64 bit.
 
-![PalPlay artwork](img/palplay.jpg)
+![PalPlay artwork](img/palplay-art.jpg)
 
 ## Download
 

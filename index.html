@@ -7,7 +7,7 @@
 <meta name="description" content="PalPlay keeps your video and music in one small window that stays on top. Download it for Windows, see what's new and get add-ons.">
 <meta property="og:title" content="PalPlay for Windows">
 <meta property="og:description" content="Video and music in one small window that stays on top.">
-<meta property="og:image" content="https://grizzlebox.github.io/PalPlay/img/palplay.jpg">
+<meta property="og:image" content="https://grizzlebox.github.io/PalPlay/img/palplay-art.jpg">
 <meta property="og:url" content="https://grizzlebox.github.io/PalPlay/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
@@ -49,7 +49,7 @@ nav a:hover{color:var(--lime)}
 #panel small{display:block;color:#5c4a7a;font-size:14px}
 
 .stage{position:relative;overflow:hidden;background:#05030a}
-.stage .fill{position:absolute;inset:-40px;background:url(img/palplay.jpg) center/cover;filter:blur(26px) brightness(.42)}
+.stage .fill{position:absolute;inset:-40px;background:url(img/palplay-art.jpg) center/cover;filter:blur(26px) brightness(.42)}
 .stage .art{position:relative;margin:auto;width:auto;height:min(67.1vw,max(400px,100svh - 316px));aspect-ratio:1168/784}
 .go{background:var(--lime);color:#120a00}
 .go .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px 48px;padding-block:24px}
@@ -69,8 +69,8 @@ nav a:hover{color:var(--lime)}
 .bar{display:flex;align-items:center;gap:10px;padding:8px 12px;color:#b9b9c6}
 .bar i{flex:1;font-style:normal;background:#1c1c28;border-radius:7px;padding:5px 11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pick{position:relative}
-.pick div{position:absolute;inset:auto 3% 9.5%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
-.pick b{background:#10101af2;border:2px solid var(--c);border-radius:8px;text-align:center;font-size:clamp(11px,1.15vw,14px);padding:clamp(2px,.45vw,6px) 2px;font-weight:700}
+.pick div{background:#0b0714;border-radius:9px;position:absolute;inset:auto 3% 7.6%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.pick b{background:#10101a;border:2px solid var(--c);border-radius:8px;text-align:center;font-size:clamp(11px,1.15vw,14px);padding:clamp(2px,.45vw,6px) 2px;font-weight:700}
 .song{display:flex;align-items:center;gap:12px;padding:11px 14px;border-top:3px solid var(--lime)}
 .song img{width:40px;height:40px;border-radius:7px}
 .song span{flex:1;line-height:1.3}
@@ -140,7 +140,7 @@ footer p{max-width:72ch}
 <main id="top">
  <div class="stage">
   <div class="fill"></div>
-  <img class="art" src="img/palplay.jpg" width="1168" height="784" alt="PalPlay artwork: three friends in front of a neon graffiti wall. Chill. Play. Win. Press start, your adventure awaits.">
+  <img class="art" src="img/palplay-art.jpg" width="1168" height="784" alt="PalPlay artwork: four friends in a neon graffiti lounge. Chill. Play. Win. Press start, your adventure awaits.">
  </div>
  <section class="go" aria-label="Download">
   <div class="wrap">
@@ -161,7 +161,7 @@ footer p{max-width:72ch}
    <div class="desk">
     <div class="win" role="img" aria-label="Drawing of the PalPlay window with the service picker on top and music controls below">
      <div class="bar"><i>Paste a link or type to search</i></div>
-     <div class="pick"><img src="img/palplay.jpg" width="1168" height="784" alt="" loading="lazy">
+     <div class="pick"><img src="img/palplay-art.jpg" width="1168" height="784" alt="" loading="lazy">
       <div><b style="--c:#e50914">Netflix</b><b style="--c:#1ce783">Hulu</b><b style="--c:#3f7cff">Disney+</b><b style="--c:#f47521">Crunchyroll</b><b style="--c:#ff4040">YouTube</b><b style="--c:#fbbc05">Google</b></div></div>
      <div class="song"><img src="img/icon.png" alt=""><span>Your music<small>Spotify</small></span>
       <svg viewBox="0 0 84 24" fill="currentColor"><path d="M4 5h3v14H4zM20 5v14L8 12zM36 4l14 8-14 8zM64 5v14l12-7zM77 5h3v14h-3z"/></svg></div>
