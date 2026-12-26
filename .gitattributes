@@ -1,0 +1,3 @@
+# The app checks a signature over these exact bytes, so never change line endings.
+updates.json -text
+updates.json.sig -text

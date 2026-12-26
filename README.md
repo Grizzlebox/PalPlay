@@ -1,2 +1,44 @@
 # PalPlay
-Watch and listen without losing your spot Stays in front PalPlay floats above your other windows.
+
+**Your shows and music, always on top.** PalPlay is one small window for video and Spotify that stays in front while you game, work or chill. It runs on Windows 10 (version 2004 or later) and Windows 11, 64 bit.
+
+![PalPlay artwork](img/palplay.jpg)
+
+## Download
+
+Get it from the [PalPlay page](https://grizzlebox.github.io/PalPlay/). Updates and add-ons are posted there too.
+
+1. Download the zip, right click it and choose **Extract All**.
+2. Open **PalPlay.exe**. There's no installer.
+
+## Why Windows may show a warning
+
+The first time you open PalPlay, you may see a blue box that says **"Windows protected your PC"** and lists an unknown publisher.
+
+**Why it shows up.** Windows shows this for apps it doesn't recognize. PalPlay is new, and it isn't signed. Signing means paying for a certificate that puts a verified name on the app. Without one, Windows can't tell you who made it.
+
+**What it means.** The warning doesn't mean Windows found a virus. It doesn't prove the app is safe either. It means Windows doesn't know, so the choice is yours.
+
+**What to do.** If you downloaded PalPlay from the [PalPlay page](https://grizzlebox.github.io/PalPlay/) or this repository's [Releases](https://github.com/Grizzlebox/PalPlay/releases) and want to run it, click **More info**, then **Run anyway**. If your copy came from anywhere else, delete it and get it from here.
+
+Don't click past this warning for apps you don't trust.
+
+**Check your copy.** The PalPlay page lists a code for the main download, under "How do I check my download is the real one?" In PowerShell, open the folder with the zip and run:
+
+```powershell
+Get-FileHash PalPlay-app.zip
+```
+
+If the two codes don't match, don't open the file.
+
+## Good to know
+
+- You need your own accounts for Netflix, Hulu, Disney+ and Crunchyroll. Some copy protected videos may not play.
+- Google blocks signing in to Google accounts inside apps like this one.
+- Your history and sign ins stay on your PC. The gear menu can erase them.
+
+## Something not working?
+
+[Open an issue](https://github.com/Grizzlebox/PalPlay/issues) and say what you did, what happened and which version you have. The gear menu shows the version. Issues are public, so leave out passwords and account details.
+
+PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google or Spotify. Their names belong to them.
