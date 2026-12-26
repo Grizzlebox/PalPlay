@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1,
+  "sequence": 2,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,25 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.1.2",
+          "date": "2026-12-25",
+          "title": "New look",
+          "notes": [
+            "New background artwork",
+            "Windows now scans add-ons you download",
+            "Reset and sign out clear more old data"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.1.2/PalPlay-app.zip",
+              "size": 62973331,
+              "sha256": "286746ffc838bd21f5455c5fc78df0171f46b26b50bd9acee86ab4ed058ac9e0"
+            }
+          ]
+        },
         {
           "version": "2.1.0",
           "date": "2026-12-25",
