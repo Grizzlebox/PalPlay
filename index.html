@@ -91,6 +91,12 @@ dl{margin:28px 0 0;display:grid;gap:20px}
 dt{font-weight:700;font-size:19px}
 dd{margin:2px 0 0;color:var(--soft)}
 
+.skins{padding-top:0}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+figure{margin:0}
+figure img{width:100%;border-radius:14px}
+figcaption{font-weight:700;margin-top:9px}
+.more{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px;margin-top:40px}
 .rel{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:8px 32px;align-items:start;padding-block:28px;border-top:2px solid var(--lift)}
 .rel:first-child{margin-top:32px}
 .ver{font:38px/1 Knewave,Impact,sans-serif}
@@ -126,7 +132,8 @@ footer a{flex:none}
  .stage .art{height:auto;width:100%}
  .go .wrap{flex-direction:column;align-items:stretch}
  .go .btn{width:100%}
- .split,ol{grid-template-columns:minmax(0,1fr)}
+ .split,ol,.more{grid-template-columns:minmax(0,1fr)}
+ .four{grid-template-columns:repeat(2,minmax(0,1fr))}
  .rel{grid-template-columns:minmax(0,1fr)}
  .rel .btn{justify-self:start;margin-top:8px}
  .none,footer .wrap{flex-direction:column;align-items:flex-start}
@@ -193,11 +200,32 @@ footer a{flex:none}
     <dl>
      <div><dt>Stays in front</dt><dd>PalPlay floats above your other windows. Drag any edge to make it as big or small as you like.</dd></div>
      <div><dt>Video and music together</dt><dd>Show both in one window, or switch either one off. Spotify controls and volume stay in reach.</dd></div>
-     <div><dt>Pick a service or paste a link</dt><dd>Open Netflix, Hulu, Disney+, Crunchyroll, YouTube, Twitch or Kick, or type to search YouTube. You can add your own links too.</dd></div>
+     <div><dt>Pick a service or paste a link</dt><dd>Netflix, Hulu, Disney+, Prime Video, HBO Max, Crunchyroll, YouTube, Twitch, Kick and more are one click away. You can add your own links too.</dd></div>
      <div><dt>Picks up where you left off</dt><dd>Continue watching brings back your YouTube videos. Your history stays on your PC, and you can wipe it from the gear menu.</dd></div>
-     <div><dt>Shows who's live</dt><dd>Connect Twitch and a green dot shows when someone you follow is streaming.</dd></div>
+     <div><dt>Shows who's live</dt><dd>Connect Twitch and the bell lights up when someone you follow goes live. The stream fills the window, and chat pops out beside it.</dd></div>
     </dl>
    </div>
+  </div>
+ </section>
+
+ <section class="band skins" id="yours">
+  <div class="wrap">
+   <h2>Make it your own space</h2>
+   <p class="lead">Four skins change the colors, the artwork and the feel of the whole app.</p>
+   <div class="four">
+    <figure><img src="img/skin-standard.jpg" width="640" height="430" alt="Standard skin artwork" loading="lazy"><figcaption>Standard</figcaption></figure>
+    <figure><img src="img/skin-blackout.jpg" width="640" height="430" alt="Black Out skin artwork" loading="lazy"><figcaption>Black Out</figcaption></figure>
+    <figure><img src="img/skin-blossom.jpg" width="640" height="430" alt="Blossom skin artwork" loading="lazy"><figcaption>Blossom</figcaption></figure>
+    <figure><img src="img/skin-terminal.jpg" width="640" height="430" alt="Terminal skin artwork" loading="lazy"><figcaption>Terminal</figcaption></figure>
+   </div>
+   <dl class="more">
+    <div><dt>Your own music and videos</dt><dd>Pick a folder and play your songs, movies, clips and photos. Search your music by artist, album or song.</dd></div>
+    <div><dt>A Home page you set up</dt><dd>Add weather, a timer, Steam news, deals and Discord, and star the buttons you use most.</dd></div>
+    <div><dt>Free games and deals</dt><dd>Loot gathers free games, codes and Steam deals.</dd></div>
+    <div><dt>The Drop</dt><dd>Finds and news from GrizzleBox, right inside the app.</dd></div>
+    <div><dt>Easy to share</dt><dd>Copy for Discord shares a video, stream, song, deal or free game with your friends.</dd></div>
+    <div><dt>Quiet in one press</dt><dd>Ctrl+Alt+M mutes PalPlay's video and music from anywhere.</dd></div>
+   </dl>
   </div>
  </section>
 
@@ -230,7 +258,7 @@ footer a{flex:none}
   </div>
  </section>
 </main>
-<footer><div class="wrap"><p>PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google, Twitch, Kick, Discord or Spotify. Their names belong to them.<br><br>© 2026 Grizzlebox. All rights reserved. Please don't copy or reuse the PalPlay app, artwork or page without permission. The fonts have <a href="fonts/LICENSE.txt">their own license</a>.</p><a href="https://discord.gg/H53y3tXms6">Join the Discord</a><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><p>PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google, Twitch, Kick, Discord, Spotify or any other service named here. Their names belong to them.<br><br>© 2026 Grizzlebox. All rights reserved. Please don't copy or reuse the PalPlay app, artwork or page without permission. The fonts have <a href="fonts/LICENSE.txt">their own license</a>.</p><a href="https://discord.gg/H53y3tXms6">Join the Discord</a><a href="#top">Back to top</a></div></footer>
 <div id="toast" role="status" hidden><p></p><button>Close</button></div>
 
 <script>
