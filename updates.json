@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 518853,
+  "sequence": 519726,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,32 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.11.0",
+          "date": "2026-12-27",
+          "title": "Discord inside, better snapping",
+          "notes": [
+            "Discord inside PalPlay: your voice call stays on while you use other pages",
+            "A Discord button on the side bar goes straight to our server",
+            "Add-ons page in Vault, with four desktop wallpapers",
+            "A grab bar at the bottom to move the window",
+            "Right click the top bar to keep it showing",
+            "The window snaps to edges and corners: a small gap first, flush if you keep pushing",
+            "The window can\u0027t slip off the screen anymore",
+            "Ctrl \u002B mouse wheel zoom is remembered for each site",
+            "Spotify starts minimized",
+            "The music pop out stays in front of PalPlay"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.11.0/PalPlay-app.zip",
+              "size": 63952507,
+              "sha256": "14c5a5ede0a7f4aea9542f812635b3030d462f6b9e64944821e841cf0db4deec"
+            }
+          ]
+        },
         {
           "version": "2.10.0",
           "date": "2026-12-27",
