@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 517976,
+  "sequence": 518460,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,33 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.9.0",
+          "date": "2026-12-26",
+          "title": "Make it your own space",
+          "notes": [
+            "Four skins: Standard, Black Out, Blossom and Terminal",
+            "Customize Home with Discord, weather, a timer, Steam news, deals and free games",
+            "The Drop: finds and news from GrizzleBox",
+            "Loot: free games, codes, Steam deals and store buttons",
+            "WoW News, X, Facebook and Reddit in Read, and TikTok in Watch",
+            "Photos and slideshows in My Videos",
+            "My Music finds your whole library and searches by artist, album and song",
+            "Mute everything with Ctrl\u002BAlt\u002BM",
+            "Home fills the window at every size",
+            "Discord buttons open the Discord app",
+            "Kick should no longer freeze in a small window"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.9.0/PalPlay-app.zip",
+              "size": 63919148,
+              "sha256": "39b3d063bb2b2b1addef7c0f275a2ecbba1247b7b39a7833978e9d3d2e2e0c30"
+            }
+          ]
+        },
         {
           "version": "2.7.0",
           "date": "2026-12-26",
