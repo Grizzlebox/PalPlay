@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 518460,
+  "sequence": 518853,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,29 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-27",
+          "title": "Twitch with pop out chat",
+          "notes": [
+            "Live Twitch channels open with just the video, filling the window",
+            "Pop out Twitch chat: click the thin line on the right and the video keeps its size",
+            "The top bar hides without moving the video",
+            "Copy for Discord: share videos, streams, songs, deals and free games",
+            "A right click menu of our own on PalPlay\u0027s pages",
+            "Side bar words fit in every skin",
+            "Steam lists wait longer before trying again when Steam is down"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.10.0/PalPlay-app.zip",
+              "size": 63933090,
+              "sha256": "a503ab29511707d22c88f38587c3ae24e884a93cbe230f4535f4c2754b5864e7"
+            }
+          ]
+        },
         {
           "version": "2.9.0",
           "date": "2026-12-26",
