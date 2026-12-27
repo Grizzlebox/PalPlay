@@ -198,7 +198,7 @@ footer a{flex:none}
    <div>
     <h2>Watch and listen without losing your spot</h2>
     <dl>
-     <div><dt>Stays in front</dt><dd>PalPlay floats above your other windows. Drag any edge to make it as big or small as you like.</dd></div>
+     <div><dt>Stays in front</dt><dd>PalPlay floats above your other windows. Drag any edge to resize it, or use the grab bar at the bottom to move it.</dd></div>
      <div><dt>Video and music together</dt><dd>Show both in one window, or switch either one off. Spotify controls and volume stay in reach.</dd></div>
      <div><dt>Pick a service or paste a link</dt><dd>Netflix, Hulu, Disney+, Prime Video, HBO Max, Crunchyroll, YouTube, Twitch, Kick and more are one click away. You can add your own links too.</dd></div>
      <div><dt>Picks up where you left off</dt><dd>Continue watching brings back your YouTube videos. Your history stays on your PC, and you can wipe it from the gear menu.</dd></div>
@@ -219,6 +219,9 @@ footer a{flex:none}
     <figure><img src="img/skin-terminal.jpg" width="640" height="430" alt="Terminal skin artwork" loading="lazy"><figcaption>Terminal</figcaption></figure>
    </div>
    <dl class="more">
+    <div><dt>Discord inside</dt><dd>Open Discord right in PalPlay. Your voice call stays on while you use other pages.</dd></div>
+    <div><dt>Snaps into place</dt><dd>Drop the window near an edge or corner and it lines up with a small gap. Keep pushing and it sits flush.</dd></div>
+    <div><dt>Wallpapers to match</dt><dd>Put any of the four skins on your desktop, sized for your screen.</dd></div>
     <div><dt>Your own music and videos</dt><dd>Pick a folder and play your songs, movies, clips and photos. Search your music by artist, album or song.</dd></div>
     <div><dt>A Home page you set up</dt><dd>Add weather, a timer, Steam news, deals and Discord, and star the buttons you use most.</dd></div>
     <div><dt>Free games and deals</dt><dd>Loot gathers free games, codes and Steam deals.</dd></div>
@@ -322,7 +325,7 @@ const draw=data=>{
  }else{
   const box=el('div','none'),t=el('div');
   box.innerHTML='<svg viewBox="0 0 100 76" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 60 8 20l24 21L50 9l17 32 25-21-9 40ZM17 71h66"/></svg>';
-  t.append(el('h3','','The first add-on is still to come'),el('p','','When one is ready it shows up here, and the bell at the top lights up.'));
+  t.append(el('h3','','Four wallpapers are already inside PalPlay'),el('p','','Open Vault, then Add-ons, to put one on your desktop. When there is an add-on to download, it shows up here and the bell at the top lights up.'));
   box.append(t);$('adds').replaceChildren(box);
  }
 

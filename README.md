@@ -4,7 +4,7 @@
 
 ![PalPlay artwork](img/palplay-art.jpg)
 
-It opens your streaming services, plays your own music and videos, shows who's live on Twitch, finds free games and deals, and comes in four skins.
+It opens your streaming services, plays your own music and videos, shows who's live on Twitch, finds free games and deals, and comes in four skins with matching wallpapers. Discord opens inside it, and your voice call stays on while you use other pages.
 
 ## Download
 
