@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 519726,
+  "sequence": 519878,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,32 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.12.0",
+          "date": "2026-12-27",
+          "title": "**PalPlay 2.12.0: Maximize button, darker Black Out**",
+          "notes": [
+            "**PalPlay 2.12.0: Maximize button, darker Black Out**",
+            "**New**",
+            "* Maximize button: fills your screen, and one more click brings back the same size and spot",
+            "* Double click the top bar to maximize, or drag it to pull the window loose",
+            "* Add a skin: open a PalPlay skin file and use it with one click",
+            "* Terms and a privacy policy, with one click to agree the first time. Both are always in Settings, next to the version",
+            "**Better**",
+            "* Black Out is much darker, with buttons that stand out",
+            "* YouTube videos leave your history after 30 days, unless you play them again",
+            "* The top bar no longer gets stuck above the screen when the updates window opens"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.12.0/PalPlay-app.zip",
+              "size": 63971719,
+              "sha256": "41820755d662089c4638a1fce762159aa33ffd61e90c17224d4431871966c4ab"
+            }
+          ]
+        },
         {
           "version": "2.11.0",
           "date": "2026-12-27",
