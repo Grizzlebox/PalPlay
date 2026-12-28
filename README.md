@@ -38,6 +38,7 @@ If the two codes don't match, don't open the file.
 - You need your own accounts for Netflix, Hulu, Disney+ and Crunchyroll. Some copy protected videos may not play.
 - Signing in to Google and YouTube works, though Google may still refuse it for some people. If that happens, or you would rather not sign in inside an app, use your normal browser.
 - Your history and sign ins stay on your PC. The gear menu can erase them.
+- Read the [Terms of Use](https://grizzlebox.github.io/PalPlay/terms.html) and the [Privacy Policy](https://grizzlebox.github.io/PalPlay/privacy.html).
 
 ## Something not working?
 

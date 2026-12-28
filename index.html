@@ -82,6 +82,7 @@ figcaption{font-weight:700;margin-top:9px}
 .ver{font:38px/1 Knewave,Impact,sans-serif}
 .rel time{display:block;color:var(--soft);font-size:15px;margin-top:6px}
 .rel ul{margin:10px 0 0;padding-left:20px;color:var(--soft);max-width:64ch}
+.rel .label{list-style:none;margin:10px 0 2px -20px;color:var(--ink);font-weight:700}
 .adds{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px;margin-top:32px}
 .add{background:var(--violet);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
 .add p{color:var(--soft)}
@@ -157,7 +158,7 @@ footer a{flex:none}
   <div class="wrap split">
    <div class="desk">
     <img class="win" src="img/app-home.jpg" width="1600" height="931" loading="lazy" alt="PalPlay's Home page: a side bar with Home, Watch, Listen, Read, Vault, Loot and Discord, and a grid of services to pick from over the PalPlay art">
-    <p class="cap">The Home page in PalPlay 2.11.0.</p>
+    <p class="cap">PalPlay's Home page.</p>
    </div>
    <div>
     <h2>Watch and listen without losing your spot</h2>
@@ -165,7 +166,7 @@ footer a{flex:none}
      <div><dt>Stays in front</dt><dd>PalPlay floats above your other windows. Drag any edge to resize it, or use the grab bar at the bottom to move it.</dd></div>
      <div><dt>Video and music together</dt><dd>Show both in one window, or switch either one off. Spotify controls and volume stay in reach.</dd></div>
      <div><dt>Pick a service or paste a link</dt><dd>Netflix, Hulu, Disney+, Prime Video, HBO Max, Crunchyroll, YouTube, Twitch, Kick and more are one click away. You can add your own links too.</dd></div>
-     <div><dt>Picks up where you left off</dt><dd>Continue watching brings back your YouTube videos. Your history stays on your PC, and you can wipe it from the gear menu.</dd></div>
+     <div><dt>Picks up where you left off</dt><dd>Continue watching brings back your YouTube videos. Your history stays on your PC, and you can wipe it from the gear menu. YouTube videos drop off after 30 days unless you play them again.</dd></div>
      <div><dt>Shows who's live</dt><dd>Connect Twitch and the bell lights up when someone you follow goes live. The stream fills the window, and chat pops out beside it.</dd></div>
     </dl>
    </div>
@@ -175,7 +176,7 @@ footer a{flex:none}
  <section class="band skins" id="yours">
   <div class="wrap">
    <h2>Make it your own space</h2>
-   <p class="lead">Four skins change the colors, the artwork and the feel of the whole app.</p>
+   <p class="lead">Four skins change the colors, the artwork and the feel of the whole app. If someone sends you a PalPlay skin file, open it and use it with one click.</p>
    <div class="four">
     <figure><img src="img/skin-standard.jpg" width="640" height="430" alt="Standard skin artwork" loading="lazy"><figcaption>Standard</figcaption></figure>
     <figure><img src="img/skin-blackout.jpg" width="640" height="430" alt="Black Out skin artwork" loading="lazy"><figcaption>Black Out</figcaption></figure>
@@ -184,7 +185,7 @@ footer a{flex:none}
    </div>
    <dl class="more">
     <div><dt>Discord inside</dt><dd>Open Discord right in PalPlay. Your voice call stays on while you use other pages.</dd></div>
-    <div><dt>Snaps into place</dt><dd>Drop the window near an edge or corner and it lines up with a small gap. Keep pushing and it sits flush.</dd></div>
+    <div><dt>Fits where you want it</dt><dd>Drop the window near an edge or corner and it snaps into place. Maximize fills the screen, and one more click brings back the same size and spot.</dd></div>
     <div><dt>Wallpapers to match</dt><dd>Put any of the four skins on your desktop, sized for your screen.</dd></div>
     <div><dt>Your own music and videos</dt><dd>Pick a folder and play your songs, movies, clips and photos. Search your music by artist, album or song.</dd></div>
     <div><dt>A Home page you set up</dt><dd>Add weather, a timer, Steam news, deals and Discord, and star the buttons you use most.</dd></div>
@@ -225,7 +226,7 @@ footer a{flex:none}
   </div>
  </section>
 </main>
-<footer><div class="wrap"><p>PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google, Twitch, Kick, Discord, Spotify or any other service named here. Their names belong to them.<br><br>© 2026 Grizzlebox. All rights reserved. Please don't copy or reuse the PalPlay app, artwork or page without permission. The fonts have <a href="fonts/LICENSE.txt">their own license</a>.</p><a href="https://discord.gg/H53y3tXms6">Join the Discord</a><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><p>PalPlay is an independent project. It isn't made or endorsed by Netflix, Hulu, Disney, Crunchyroll, Google, Twitch, Kick, Discord, Spotify or any other service named here. Their names belong to them.<br><br>© 2026 Grizzlebox. All rights reserved. Please don't copy or reuse the PalPlay app, artwork or page without permission. The fonts have <a href="fonts/LICENSE.txt">their own license</a>.</p><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="https://discord.gg/H53y3tXms6">Join the Discord</a><a href="#top">Back to top</a></div></footer>
 <div id="toast" role="status" hidden><p></p><button>Close</button></div>
 
 <script>
@@ -254,8 +255,15 @@ document.addEventListener('click',e=>{if(!panel.contains(e.target)&&!bell.contai
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){show(false);bell.focus()}});
 bell.onclick=()=>{$('toast').hidden=true;show(panel.hidden)};
 
+// Notes pasted from a GitHub post carry its formatting. Take off the stars, the version in the title and a repeated title.
+const plain=t=>String(t).replace(/\*\*/g,'').replace(/^\s*[*-]\s+/,'').trim();
+const tidy=(item,r)=>{
+ const full=plain(r.title),lead=`${item.name} ${r.version}:`;
+ const notes=(r.notes||[]).filter(n=>plain(n)&&plain(n)!==full).map(n=>({text:plain(n),label:/^\s*\*\*[^*]+\*\*\s*$/.test(n)}));
+ return {...r,title:full.startsWith(lead)?full.slice(lead.length).trim():full,notes}};
+
 const draw=data=>{
- const items=data.items||[],apps=items.filter(i=>i.type==='app'),adds=items.filter(i=>i.type==='addon');
+ const items=(data.items||[]).map(i=>({...i,releases:(i.releases||[]).map(r=>tidy(i,r))})),apps=items.filter(i=>i.type==='app'),adds=items.filter(i=>i.type==='addon');
  const all=items.flatMap(i=>(i.releases||[]).map(r=>({...r,item:i,key:i.id+'@'+r.version}))).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
 
  const now=apps[0]?.releases?.[0],full=now?.files.find(f=>f.kind==='full'),small=now?.files.find(f=>f.kind==='small');
@@ -274,7 +282,7 @@ const draw=data=>{
  if(now)$('releases').replaceChildren(...apps.flatMap(a=>a.releases.map((r,i)=>{
   const row=el('article','rel'),left=el('div'),mid=el('div'),ul=el('ul');
   left.append(el('div','ver',r.version),el('time','',day(r.date)));
-  ul.append(...(r.notes||[]).map(n=>el('li','',n)));mid.append(el('h3','',r.title),ul);row.append(left,mid);
+  ul.append(...r.notes.map(n=>el('li',n.label?'label':'',n.text)));mid.append(el('h3','',r.title),ul);row.append(left,mid);
   const f=r.files.find(f=>f.kind==='full')||r.files[0];
   if(f&&!i)row.append(button(f,'Download')); // only the newest version is offered
   return row})));

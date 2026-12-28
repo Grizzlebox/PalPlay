@@ -1,0 +1,31 @@
+/* Shared by terms.html and privacy.html. */
+@font-face{font-family:Knewave;src:url(fonts/knewave.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:dark;--night:#0e0718;--lift:#3b1a6d;--lime:#a6ea1c;--orange:#ff7a2b;--ink:#f7f3ff;--soft:#cbbde4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--soft);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-wrap:break-word}
+.wrap{width:min(760px,100% - 40px);margin-inline:auto}
+a{color:var(--lime);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:26px/1 Knewave,Impact,sans-serif;text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:8px}
+main{padding-block:36px 48px}
+h1{font:400 clamp(32px,6vw,46px)/1.1 Knewave,Impact,sans-serif;color:var(--lime);margin:0 0 10px}
+h2{font-size:23px;line-height:1.25;color:var(--ink);margin:38px 0 0}
+p{margin:14px 0 0}
+b{color:var(--ink)}
+ul{margin:12px 0 0;padding-left:22px}
+li{margin-top:8px}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid var(--lift)}
+th{color:var(--ink)}
+tbody th{width:22%}
+footer{border-top:1px solid var(--lift);padding-block:26px 44px}
+@media(max-width:620px){
+ thead{display:none}
+ table,tbody,tr,tbody th,td{display:block;width:auto}
+ tr{border-bottom:1px solid var(--lift);padding-block:12px}
+ tbody th,td{border:0;padding:2px 0}
+ td::before{content:attr(data-label) ": ";color:var(--ink);font-weight:600}
+}
