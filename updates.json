@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 519878,
+  "sequence": 522602,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,31 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.13.0",
+          "date": "2026-12-29",
+          "title": "Multiview and gaming news",
+          "notes": [
+            "Multiview: watch 2, 3 or 4 things at once, and pick which one you hear",
+            "Gaming news in Read, from PC Gamer, GamesRadar\u002B and Game Informer, each with its own switch",
+            "World of Warcraft news in the Game news box, from Wowhead",
+            "Sites can\u0027t open pop up windows anymore. What they open waits as a small label until you want it",
+            "Closing PalPlay with Discord open no longer shows an error",
+            "Sign out everywhere now finishes even if you close PalPlay too soon",
+            "On Netflix, use its own full screen button to fill the window",
+            "Skin files with a damaged picture are checked more strictly",
+            "If PalPlay ever shows an error, it now names the version"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.13.0/PalPlay-app.zip",
+              "size": 63994047,
+              "sha256": "5e6b3fbd9bda2103fa04c83b68cd485db4f4df09d6599985a72b1cbaa14f1e5a"
+            }
+          ]
+        },
         {
           "version": "2.12.0",
           "date": "2026-12-27",
