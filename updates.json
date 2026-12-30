@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 522602,
+  "sequence": 523834,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,28 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.14.0",
+          "date": "2026-12-30",
+          "title": "Song slider and Kick Following",
+          "notes": [
+            "Song slider: drag to any part of a song, in Spotify and My Music",
+            "Kick Following button in Watch opens the channels you follow on Kick",
+            "In multiview, click the speaker on the tile you hear to mute it",
+            "Black Out has a new background on every page except Home",
+            "All gaming news opens inside PalPlay, Game Informer included",
+            "Shorter volume bar in the music strip"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.14.0/PalPlay-app.zip",
+              "size": 64309291,
+              "sha256": "dacb9d315311a88e130b6ae4b13a8f811de22db642b528b6ac169b3658ae5c57"
+            }
+          ]
+        },
         {
           "version": "2.13.0",
           "date": "2026-12-29",
