@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 523834,
+  "sequence": 527049,
   "items": [
     {
       "id": "palplay",
@@ -8,6 +8,27 @@
       "name": "PalPlay",
       "summary": "Video and music in one small window that stays on top.",
       "releases": [
+        {
+          "version": "2.15.0",
+          "date": "2027-01-01",
+          "title": "Your own videos in Multiview and anime news",
+          "notes": [
+            "Multiview can play your own videos and photo slideshows in a tile",
+            "Pick songs from My Music in Multiview, and they play in the music strip",
+            "Multiview now opens the services from Listen and Read too",
+            "Anime news in Read, from Crunchyroll News and Anime News Network, with search",
+            "Put Anime news on Home with Customize, as a box or a small button"
+          ],
+          "files": [
+            {
+              "kind": "full",
+              "label": "PalPlay for Windows",
+              "url": "https://github.com/Grizzlebox/PalPlay/releases/download/v2.15.0/PalPlay-app.zip",
+              "size": 64313657,
+              "sha256": "34876e4e970354ceaab62fc1278eec418a9d1ed3be8c85aaf9f7366360c5cd80"
+            }
+          ]
+        },
         {
           "version": "2.14.0",
           "date": "2026-12-30",
